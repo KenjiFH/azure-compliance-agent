@@ -56,7 +56,6 @@ async function init() {
   drawHighlights();
   renderList();
 }
-
 // Azure polygons are in page units (inches for PDFs); scale to rendered pixels via page width.
 function drawHighlights() {
   for (const f of review.findings) {
